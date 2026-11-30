@@ -12,7 +12,7 @@
       "name": "getpabs",
       "source": "./",
       "description": "Your product and design lead, connected to the right Pabs project in each conversation.",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "category": "productivity"
     }
   ]
